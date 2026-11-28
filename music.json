@@ -179,7 +179,8 @@
     "11-25": 2026,
     "11-26": 2026,
     "11-27": 2026,
-    "11-28": 2026
+    "11-28": 2026,
+    "11-29": 2026
   },
   "08-29": [
     {
@@ -4619,6 +4620,52 @@
       "year": 1980,
       "image": "https://dn710003.ca.archive.org/0/items/mbid-eefe3029-2681-4d64-8eeb-73855243f1c2/mbid-eefe3029-2681-4d64-8eeb-73855243f1c2-31559774539_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/720d64da-e200-3bea-ae34-9cc0ea83c66e"
+    }
+  ],
+  "11-29": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Blinding Lights",
+      "curation": "오늘의 발견",
+      "artist": "위켄드",
+      "year": 2019,
+      "image": "https://dn711008.ca.archive.org/0/items/mbid-6e560572-8fc0-4f53-bde3-75d844cce6f5/mbid-6e560572-8fc0-4f53-bde3-75d844cce6f5-24754974144_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/9b905cac-df8d-4942-bc4e-4fe0f2ed635f"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Street's Disciple",
+      "curation": "오늘의 발견",
+      "artist": "나스",
+      "year": 2004,
+      "image": "https://dn710700.ca.archive.org/0/items/mbid-0ab7fad0-c4c3-32db-b79f-f390ec5e14e4/mbid-0ab7fad0-c4c3-32db-b79f-f390ec5e14e4-14416085802_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/a507b2f2-aa1d-3630-89a2-1a9f167074d9"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "G N' R Lies",
+      "curation": "오늘의 발견",
+      "artist": "건스 앤 로지스",
+      "year": 1988,
+      "image": "https://dn721604.ca.archive.org/0/items/mbid-38c8da0f-5063-46e8-97e9-0b43cff19856/mbid-38c8da0f-5063-46e8-97e9-0b43cff19856-23862015470_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/b1b42d92-bbd0-349d-b2f8-ee4e6ef1bd9c"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "& Seotaiji 15th Anniversary",
+      "curation": "오늘의 발견",
+      "artist": "서태지",
+      "year": 2007,
+      "image": "https://dn710206.ca.archive.org/0/items/mbid-c3a3fa2f-8759-438c-bdf2-04e16163ad1b/mbid-c3a3fa2f-8759-438c-bdf2-04e16163ad1b-34530525473_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/b3175522-66e5-3e25-94bd-ae72dd77aaaf"
     }
   ]
 }
