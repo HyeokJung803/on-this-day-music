@@ -180,7 +180,8 @@
     "11-26": 2026,
     "11-27": 2026,
     "11-28": 2026,
-    "11-29": 2026
+    "11-29": 2026,
+    "11-30": 2026
   },
   "08-29": [
     {
@@ -4666,6 +4667,52 @@
       "year": 2007,
       "image": "https://dn710206.ca.archive.org/0/items/mbid-c3a3fa2f-8759-438c-bdf2-04e16163ad1b/mbid-c3a3fa2f-8759-438c-bdf2-04e16163ad1b-34530525473_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/b3175522-66e5-3e25-94bd-ae72dd77aaaf"
+    }
+  ],
+  "11-30": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "The Visitors",
+      "curation": "오늘의 발견",
+      "artist": "아바",
+      "year": 1981,
+      "image": "https://dn721901.ca.archive.org/0/items/mbid-8b29dbae-6ec2-4aad-8db1-a23333bd8b92/mbid-8b29dbae-6ec2-4aad-8db1-a23333bd8b92-1606802174_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/76bb9f69-b5c1-31be-9bbf-b4b3d98988b0"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Q65244101",
+      "curation": "오늘의 발견",
+      "artist": "Reece",
+      "year": 2018,
+      "image": "https://dn710205.ca.archive.org/0/items/mbid-25f50579-c881-4918-ad9e-8484223cf7b1/mbid-25f50579-c881-4918-ad9e-8484223cf7b1-36155421398_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/3357b581-5298-434e-80e5-e9b1e43d5531"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Thriller",
+      "curation": "오늘의 발견",
+      "artist": "마이클 잭슨",
+      "year": 1982,
+      "image": "https://dn710605.ca.archive.org/0/items/mbid-e1b94ba6-c63c-4c2d-8928-9d1a525b7000/mbid-e1b94ba6-c63c-4c2d-8928-9d1a525b7000-22018478497_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "Breath of Love: Last Piece",
+      "curation": "오늘의 발견",
+      "artist": "GOT7",
+      "year": 2020,
+      "image": "https://dn721607.ca.archive.org/0/items/mbid-9de5cf2e-30d8-4f1c-be3f-fa673f61e9e9/mbid-9de5cf2e-30d8-4f1c-be3f-fa673f61e9e9-28486703699_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/f427a340-0d2c-44a1-baeb-fac18a884e8b"
     }
   ]
 }
