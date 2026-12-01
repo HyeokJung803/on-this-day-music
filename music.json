@@ -181,7 +181,8 @@
     "11-27": 2026,
     "11-28": 2026,
     "11-29": 2026,
-    "11-30": 2026
+    "11-30": 2026,
+    "12-01": 2026
   },
   "08-29": [
     {
@@ -4713,6 +4714,41 @@
       "year": 2020,
       "image": "https://dn721607.ca.archive.org/0/items/mbid-9de5cf2e-30d8-4f1c-be3f-fa673f61e9e9/mbid-9de5cf2e-30d8-4f1c-be3f-fa673f61e9e9-28486703699_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/f427a340-0d2c-44a1-baeb-fac18a884e8b"
+    }
+  ],
+  "12-01": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Life for Rent",
+      "curation": "오늘의 발견",
+      "artist": "다이도",
+      "year": 2003,
+      "image": "https://dn710706.ca.archive.org/0/items/mbid-dd4298a2-07f6-411a-8725-bfe78593064a/mbid-dd4298a2-07f6-411a-8725-bfe78593064a-10131155977_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/b0cd6672-3674-3112-9489-399780ea3e94"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Live Magic",
+      "curation": "오늘의 발견",
+      "artist": "퀸",
+      "year": 1986,
+      "image": "https://ia903202.us.archive.org/19/items/mbid-fb32f55c-6f3d-3734-bee6-333234746024/mbid-fb32f55c-6f3d-3734-bee6-333234746024-3682599767_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/c88dba71-c542-3424-b746-05f6c8f3e060"
+    },
+    {
+      "region": "KR",
+      "type": "싱글",
+      "genre": "KOREAN MUSIC",
+      "title": "메리크리",
+      "curation": "오늘의 발견",
+      "artist": "보아",
+      "year": 2004,
+      "image": "https://dn711405.ca.archive.org/0/items/mbid-6ecafed2-857e-4ad2-917b-ba55ddadc0a0/mbid-6ecafed2-857e-4ad2-917b-ba55ddadc0a0-8837793950_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/164c8d29-f8c9-3e86-a918-690cd41bd2cf"
     }
   ]
 }
