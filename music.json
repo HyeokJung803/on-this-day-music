@@ -182,7 +182,8 @@
     "11-28": 2026,
     "11-29": 2026,
     "11-30": 2026,
-    "12-01": 2026
+    "12-01": 2026,
+    "12-02": 2026
   },
   "08-29": [
     {
@@ -4749,6 +4750,52 @@
       "year": 2004,
       "image": "https://dn711405.ca.archive.org/0/items/mbid-6ecafed2-857e-4ad2-917b-ba55ddadc0a0/mbid-6ecafed2-857e-4ad2-917b-ba55ddadc0a0-8837793950_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/164c8d29-f8c9-3e86-a918-690cd41bd2cf"
+    }
+  ],
+  "12-02": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "Made in Germany 1995–2011",
+      "curation": "오늘의 발견",
+      "artist": "람슈타인",
+      "year": 2011,
+      "image": "https://dn721604.ca.archive.org/0/items/mbid-f6edb0e9-a08d-41bb-9ce6-356925a52000/mbid-f6edb0e9-a08d-41bb-9ce6-356925a52000-34434263326_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/2fb4554c-6ae3-4423-98ac-08c91d9fe99f"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Heroes & Villains",
+      "curation": "오늘의 발견",
+      "artist": "메트로 붐인",
+      "year": 2022,
+      "image": "https://dn721808.ca.archive.org/0/items/mbid-45518e8a-b0a0-4312-82eb-eb87078e7452/mbid-45518e8a-b0a0-4312-82eb-eb87078e7452-34243028894_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/34b796b2-5c30-40a5-b957-80ef996c9128"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Best Of",
+      "curation": "오늘의 발견",
+      "artist": "Vanilla Ninja",
+      "year": 2005,
+      "image": "https://dn711300.ca.archive.org/0/items/mbid-6dd637ec-6946-4dd5-9e9f-529b08979b84/mbid-6dd637ec-6946-4dd5-9e9f-529b08979b84-16133563918_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/422ad7c4-c020-3b96-97f4-2d0dbe29b5b2"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "Indigo",
+      "curation": "오늘의 발견",
+      "artist": "김남준",
+      "year": 2022,
+      "image": "https://dn710009.ca.archive.org/0/items/mbid-76e774e8-3699-49ed-a7b0-0904538b9e83/mbid-76e774e8-3699-49ed-a7b0-0904538b9e83-34246605722_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/e2c8844c-9efb-409b-838f-38c371639100"
     }
   ]
 }
