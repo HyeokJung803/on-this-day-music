@@ -183,7 +183,8 @@
     "11-29": 2026,
     "11-30": 2026,
     "12-01": 2026,
-    "12-02": 2026
+    "12-02": 2026,
+    "12-04": 2026
   },
   "08-29": [
     {
@@ -4796,6 +4797,63 @@
       "year": 2022,
       "image": "https://dn710009.ca.archive.org/0/items/mbid-76e774e8-3699-49ed-a7b0-0904538b9e83/mbid-76e774e8-3699-49ed-a7b0-0904538b9e83-34246605722_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/e2c8844c-9efb-409b-838f-38c371639100"
+    }
+  ],
+  "12-04": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Dear Jessie",
+      "curation": "오늘의 발견",
+      "artist": "마돈나",
+      "year": 1989,
+      "image": "https://ia801601.us.archive.org/33/items/mbid-b7b91b55-62be-4397-8d0e-f6803e60e0d0/mbid-b7b91b55-62be-4397-8d0e-f6803e60e0d0-45089152810_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/c8c9d576-86e2-4a13-b88f-c7690ccb1c86"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Big Boi and Dre Present... Outkast",
+      "curation": "오늘의 발견",
+      "artist": "아웃캐스트",
+      "year": 2001,
+      "image": "https://dn710703.ca.archive.org/0/items/mbid-7500a0d5-923b-421c-b7c6-07dda80c0020/mbid-7500a0d5-923b-421c-b7c6-07dda80c0020-21704818307_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/bbf05afc-582d-3db6-8cf6-73a019794bef"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "R&B/SOUL",
+      "title": "Return of the Tender Lover",
+      "curation": "오늘의 발견",
+      "artist": "베이비페이스",
+      "year": 2015,
+      "image": "https://dn710700.ca.archive.org/0/items/mbid-5de82225-823f-42ca-8b08-a2c8e1043988/mbid-5de82225-823f-42ca-8b08-a2c8e1043988-28969166466_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/319add8a-a855-4a6b-9e85-1d769e9119ec"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Beatles for Sale",
+      "curation": "오늘의 발견",
+      "artist": "비틀즈",
+      "year": 1964,
+      "image": "https://dn710907.ca.archive.org/0/items/mbid-c9f28bf9-3e03-4da2-b0b8-5d76691df7de/mbid-c9f28bf9-3e03-4da2-b0b8-5d76691df7de-20475617609_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/f50a3b6f-27f0-3832-bd3f-3568dc557d95"
+    },
+    {
+      "region": "KR",
+      "type": "싱글",
+      "genre": "KOREAN MUSIC",
+      "title": "TALK THAT",
+      "curation": "오늘의 발견",
+      "artist": "시크릿",
+      "year": 2012,
+      "image": "https://dn721901.ca.archive.org/0/items/mbid-f5a89153-7346-49e1-8828-344a3acecc92/mbid-f5a89153-7346-49e1-8828-344a3acecc92-35226825814_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/9dcb7760-f932-4689-a361-e04b90438e0a"
     }
   ]
 }
