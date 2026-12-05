@@ -184,7 +184,8 @@
     "11-30": 2026,
     "12-01": 2026,
     "12-02": 2026,
-    "12-04": 2026
+    "12-04": 2026,
+    "12-06": 2026
   },
   "08-29": [
     {
@@ -4854,6 +4855,63 @@
       "year": 2012,
       "image": "https://dn721901.ca.archive.org/0/items/mbid-f5a89153-7346-49e1-8828-344a3acecc92/mbid-f5a89153-7346-49e1-8828-344a3acecc92-35226825814_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/9dcb7760-f932-4689-a361-e04b90438e0a"
+    }
+  ],
+  "12-06": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "Romance",
+      "curation": "오늘의 발견",
+      "artist": "카밀라 카베요",
+      "year": 2019,
+      "image": "https://dn711403.ca.archive.org/0/items/mbid-f693d0ed-1b83-4a5a-be41-d6b0ac31320f/mbid-f693d0ed-1b83-4a5a-be41-d6b0ac31320f-24812432877_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/03e3ccec-c1ee-443f-994f-8c81a35841c2"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Rappa Ternt Sanga",
+      "curation": "오늘의 발견",
+      "artist": "티페인",
+      "year": 2005,
+      "image": "https://dn721805.ca.archive.org/0/items/mbid-38b54790-0c06-4854-b585-e90fe6d12c1b/mbid-38b54790-0c06-4854-b585-e90fe6d12c1b-17629444597_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/67e605d5-74c4-37f7-b657-e4d2396e8c50"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "R&B/SOUL",
+      "title": "Black Panties",
+      "curation": "오늘의 발견",
+      "artist": "R. 켈리",
+      "year": 2013,
+      "image": "https://ia801508.us.archive.org/25/items/mbid-b75c2dc2-3051-420c-aa14-5c47096c3eb1/mbid-b75c2dc2-3051-420c-aa14-5c47096c3eb1-33668823218_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/09268006-0e47-49ec-908c-fc02258c7bd2"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Beggars Banquet",
+      "curation": "오늘의 발견",
+      "artist": "롤링 스톤스",
+      "year": 1968,
+      "image": "https://ia801408.us.archive.org/3/items/mbid-dc8ef7f6-ca57-45fd-bcfc-ce98189b48f5/mbid-dc8ef7f6-ca57-45fd-bcfc-ce98189b48f5-33500683362_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/6e672bbd-7c7f-32f8-8335-c603be99d13b"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "MOONRISE",
+      "curation": "오늘의 발견",
+      "artist": "데이식스",
+      "year": 2017,
+      "image": "https://dn721605.ca.archive.org/0/items/mbid-f9bb4150-4f5b-45ff-82dd-e72ff87b717a/mbid-f9bb4150-4f5b-45ff-82dd-e72ff87b717a-38002703383_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/234a8275-4257-4fec-8e37-fe83cca432ea"
     }
   ]
 }
