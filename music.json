@@ -185,7 +185,8 @@
     "12-01": 2026,
     "12-02": 2026,
     "12-04": 2026,
-    "12-06": 2026
+    "12-06": 2026,
+    "12-07": 2026
   },
   "08-29": [
     {
@@ -4912,6 +4913,63 @@
       "year": 2017,
       "image": "https://dn721605.ca.archive.org/0/items/mbid-f9bb4150-4f5b-45ff-82dd-e72ff87b717a/mbid-f9bb4150-4f5b-45ff-82dd-e72ff87b717a-38002703383_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/234a8275-4257-4fec-8e37-fe83cca432ea"
+    }
+  ],
+  "12-07": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "우에카라 마리코",
+      "curation": "오늘의 발견",
+      "artist": "AKB48",
+      "year": 2011,
+      "image": "https://dn710603.ca.archive.org/0/items/mbid-8055c9ef-fdd1-4a24-b70c-06b234f9254e/mbid-8055c9ef-fdd1-4a24-b70c-06b234f9254e-24330159045_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/cdc70bfd-b837-44a4-abdf-d5598d5a577b"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Lethal Injection",
+      "curation": "오늘의 발견",
+      "artist": "아이스 큐브",
+      "year": 1993,
+      "image": "https://dn711201.ca.archive.org/0/items/mbid-9000405a-3a10-4640-a491-8deaa4064d41/mbid-9000405a-3a10-4640-a491-8deaa4064d41-41278509539_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/4c2ce99c-bfeb-30d3-bad3-d62c100bf34d"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "R&B/SOUL",
+      "title": "Sit! Stay! Wait! Down!/Love Story",
+      "curation": "오늘의 발견",
+      "artist": "아무로 나미에",
+      "year": 2011,
+      "image": "https://dn710809.ca.archive.org/0/items/mbid-5f711405-27cb-4464-b757-786af031e2b8/mbid-5f711405-27cb-4464-b757-786af031e2b8-9354726047_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/36fcf9a1-955d-4294-a0c2-02e76211307c"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Wild Life",
+      "curation": "오늘의 발견",
+      "artist": "폴 매카트니와 윙스",
+      "year": 1971,
+      "image": "https://dn721607.ca.archive.org/0/items/mbid-c908e99f-aec1-35aa-bf94-6609cdcc34ef/mbid-c908e99f-aec1-35aa-bf94-6609cdcc34ef-28475275332_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/ddf9c700-2c00-3ea3-bb1f-7bf314ed88fa"
+    },
+    {
+      "region": "KR",
+      "type": "싱글",
+      "genre": "KOREAN MUSIC",
+      "title": "Lovelinus",
+      "curation": "오늘의 발견",
+      "artist": "러블리즈",
+      "year": 2015,
+      "image": "https://dn711108.ca.archive.org/0/items/mbid-70a290b2-9964-47a2-b174-4c0165bd2463/mbid-70a290b2-9964-47a2-b174-4c0165bd2463-38068872206_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/e249911e-74f7-4d9e-ae20-0a791bcdd4d2"
     }
   ]
 }
