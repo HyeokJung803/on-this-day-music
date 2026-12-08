@@ -186,7 +186,8 @@
     "12-02": 2026,
     "12-04": 2026,
     "12-06": 2026,
-    "12-07": 2026
+    "12-07": 2026,
+    "12-08": 2026
   },
   "08-29": [
     {
@@ -4970,6 +4971,52 @@
       "year": 2015,
       "image": "https://dn711108.ca.archive.org/0/items/mbid-70a290b2-9964-47a2-b174-4c0165bd2463/mbid-70a290b2-9964-47a2-b174-4c0165bd2463-38068872206_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/e249911e-74f7-4d9e-ae20-0a791bcdd4d2"
+    }
+  ],
+  "12-08": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Broken Strings",
+      "curation": "오늘의 발견",
+      "artist": "넬리 퍼타도",
+      "year": 2008,
+      "image": "https://dn710001.ca.archive.org/0/items/mbid-125a5624-ff72-42cd-b2ce-5c5d732847ad/mbid-125a5624-ff72-42cd-b2ce-5c5d732847ad-32471815272_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/de02570e-cc29-31e7-981e-5482d2c4b2f9"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Bloodas",
+      "curation": "오늘의 발견",
+      "artist": "릴 더크",
+      "year": 2017,
+      "image": "https://dn710204.ca.archive.org/0/items/mbid-5799fb7b-a28f-4371-a7d7-6323ef5e6af5/mbid-5799fb7b-a28f-4371-a7d7-6323ef5e6af5-35632901872_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/d4ab9af3-0e3d-4cf7-8f06-7a3043d01626"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Flash Gordon",
+      "curation": "오늘의 발견",
+      "artist": "퀸",
+      "year": 1980,
+      "image": "https://ia801904.us.archive.org/35/items/mbid-c8a6c0d4-1fe4-4940-a0df-cfb112f9800c/mbid-c8a6c0d4-1fe4-4940-a0df-cfb112f9800c-29058650557_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/70bd9521-c3ea-38c9-9d67-a6a6100bfa48"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "I'll Be There",
+      "curation": "오늘의 발견",
+      "artist": "BF",
+      "year": 2011,
+      "image": "https://dn721601.ca.archive.org/0/items/mbid-58fd2c9e-4e8c-4dda-a776-301a0272b71f/mbid-58fd2c9e-4e8c-4dda-a776-301a0272b71f-40863594359_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/9783a019-14bc-4f3d-b47b-9409d2631bcc"
     }
   ]
 }
