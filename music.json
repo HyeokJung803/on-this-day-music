@@ -187,7 +187,8 @@
     "12-04": 2026,
     "12-06": 2026,
     "12-07": 2026,
-    "12-08": 2026
+    "12-08": 2026,
+    "12-09": 2026
   },
   "08-29": [
     {
@@ -5017,6 +5018,52 @@
       "year": 2011,
       "image": "https://dn721601.ca.archive.org/0/items/mbid-58fd2c9e-4e8c-4dda-a776-301a0272b71f/mbid-58fd2c9e-4e8c-4dda-a776-301a0272b71f-40863594359_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/9783a019-14bc-4f3d-b47b-9409d2631bcc"
+    }
+  ],
+  "12-09": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "SOS",
+      "curation": "오늘의 발견",
+      "artist": "Q16210722",
+      "year": 2022,
+      "image": "https://dn721609.ca.archive.org/0/items/mbid-4e41fd97-eb16-455e-bcc3-8b867b7b84f0/mbid-4e41fd97-eb16-455e-bcc3-8b867b7b84f0-34308497680_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/1646286a-d0ad-4288-bfab-34b0fb7b22c1"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Stoney",
+      "curation": "오늘의 발견",
+      "artist": "포스트 말론",
+      "year": 2016,
+      "image": "https://dn711204.ca.archive.org/0/items/mbid-be737efb-043a-4049-8a12-0824c0799e90/mbid-be737efb-043a-4049-8a12-0824c0799e90-20586275432_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/3843ba6a-0b1e-48c0-bc86-2f64e6d9525c"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Fresh Cream",
+      "curation": "오늘의 발견",
+      "artist": "크림",
+      "year": 1966,
+      "image": "https://dn711101.ca.archive.org/0/items/mbid-e33f748d-bc5b-4b32-b45d-022ed8e75d37/mbid-e33f748d-bc5b-4b32-b45d-022ed8e75d37-5216377247_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/38d65202-a589-38ad-bf19-6161193340ee"
+    },
+    {
+      "region": "KR",
+      "type": "싱글",
+      "genre": "KOREAN MUSIC",
+      "title": "마모리타이 ~White Wishes~",
+      "curation": "오늘의 발견",
+      "artist": "보아",
+      "year": 2009,
+      "image": "https://dn710709.ca.archive.org/0/items/mbid-a3f76bb0-dafb-48e8-8a68-091fc623e33f/mbid-a3f76bb0-dafb-48e8-8a68-091fc623e33f-9545050302_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/5f2057c0-46f8-4ca1-a6c5-5f8e8d62c5de"
     }
   ]
 }
