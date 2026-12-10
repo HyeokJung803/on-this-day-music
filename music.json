@@ -188,7 +188,8 @@
     "12-06": 2026,
     "12-07": 2026,
     "12-08": 2026,
-    "12-09": 2026
+    "12-09": 2026,
+    "12-10": 2026
   },
   "08-29": [
     {
@@ -5064,6 +5065,63 @@
       "year": 2009,
       "image": "https://dn710709.ca.archive.org/0/items/mbid-a3f76bb0-dafb-48e8-8a68-091fc623e33f/mbid-a3f76bb0-dafb-48e8-8a68-091fc623e33f-9545050302_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/5f2057c0-46f8-4ca1-a6c5-5f8e8d62c5de"
+    }
+  ],
+  "12-10": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "Just Whitney",
+      "curation": "오늘의 발견",
+      "artist": "휘트니 휴스턴",
+      "year": 2002,
+      "image": "https://dn710801.ca.archive.org/0/items/mbid-c6f08aa4-def9-42ee-9761-bd0004d36214/mbid-c6f08aa4-def9-42ee-9761-bd0004d36214-1647984416_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/38adb269-822e-393e-9cf2-aac5950b235d"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Fighting Demons",
+      "curation": "오늘의 발견",
+      "artist": "주스 월드",
+      "year": 2021,
+      "image": "https://dn721604.ca.archive.org/0/items/mbid-6c60932b-701f-401c-ad8b-7295bf467866/mbid-6c60932b-701f-401c-ad8b-7295bf467866-31216017770_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/bcc30c6a-85fb-4376-b300-1dbd93c9eba5"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "R&B/SOUL",
+      "title": "Michael",
+      "curation": "오늘의 발견",
+      "artist": "마이클 잭슨",
+      "year": 2010,
+      "image": "https://dn710808.ca.archive.org/0/items/mbid-ae3d9a82-9af0-4598-ac95-9fcdb219af3b/mbid-ae3d9a82-9af0-4598-ac95-9fcdb219af3b-15808199437_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/0656d7fa-0ed7-4d3f-887e-ed728697c5ad"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Bark at the Moon",
+      "curation": "오늘의 발견",
+      "artist": "오지 오스본",
+      "year": 1983,
+      "image": "https://dn711300.ca.archive.org/0/items/mbid-7e6a0059-6fec-4cfc-ab88-55f85bd4320e/mbid-7e6a0059-6fec-4cfc-ab88-55f85bd4320e-7124932006_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/de3c9808-9652-35ed-9022-dcc907ae3410"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "The Dreaming",
+      "curation": "오늘의 발견",
+      "artist": "몬스타엑스",
+      "year": 2021,
+      "image": "https://dn721904.ca.archive.org/0/items/mbid-ff32ca34-4e4e-4652-a674-f1299a3d9e0d/mbid-ff32ca34-4e4e-4652-a674-f1299a3d9e0d-42165584409_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/f334eca4-dab4-44a0-add4-7ced9116c271"
     }
   ]
 }
