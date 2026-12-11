@@ -189,7 +189,8 @@
     "12-07": 2026,
     "12-08": 2026,
     "12-09": 2026,
-    "12-10": 2026
+    "12-10": 2026,
+    "12-11": 2026
   },
   "08-29": [
     {
@@ -5122,6 +5123,52 @@
       "year": 2021,
       "image": "https://dn721904.ca.archive.org/0/items/mbid-ff32ca34-4e4e-4652-a674-f1299a3d9e0d/mbid-ff32ca34-4e4e-4652-a674-f1299a3d9e0d-42165584409_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/f334eca4-dab4-44a0-add4-7ced9116c271"
+    }
+  ],
+  "12-11": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Willow",
+      "curation": "오늘의 발견",
+      "artist": "테일러 스위프트",
+      "year": 2020,
+      "image": "https://dn710201.ca.archive.org/0/items/mbid-579988a6-f07a-473d-9b62-3f04a964418e/mbid-579988a6-f07a-473d-9b62-3f04a964418e-28028733954_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/05e1c8f5-bc95-49c5-aec6-dcaeaefa58db"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Infamy",
+      "curation": "오늘의 발견",
+      "artist": "맙딥",
+      "year": 2001,
+      "image": "https://ia800500.us.archive.org/26/items/mbid-ce9ab3fc-1f56-44ab-ab17-17f5e681ff94/mbid-ce9ab3fc-1f56-44ab-ab17-17f5e681ff94-37888498887_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/d4f1079a-8d2c-3829-ae94-39e8a81af9c5"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "evermore",
+      "curation": "오늘의 발견",
+      "artist": "테일러 스위프트",
+      "year": 2020,
+      "image": "https://dn710203.ca.archive.org/0/items/mbid-4e376d35-2492-43eb-80ba-88f36ca59c2d/mbid-4e376d35-2492-43eb-80ba-88f36ca59c2d-31907656502_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/e86d6219-f5a2-4edd-bf2b-3f9eab190ae0"
+    },
+    {
+      "region": "KR",
+      "type": "싱글",
+      "genre": "KOREAN MUSIC",
+      "title": "Blue World",
+      "curation": "오늘의 발견",
+      "artist": "슈퍼주니어",
+      "year": 2013,
+      "image": "https://dn710206.ca.archive.org/0/items/mbid-112fd0e6-dd42-478b-80bb-dfaff8234367/mbid-112fd0e6-dd42-478b-80bb-dfaff8234367-37043558288_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/5883c535-6b1d-4bfe-95a1-55c6086f9818"
     }
   ]
 }
