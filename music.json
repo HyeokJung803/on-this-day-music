@@ -190,7 +190,8 @@
     "12-08": 2026,
     "12-09": 2026,
     "12-10": 2026,
-    "12-11": 2026
+    "12-11": 2026,
+    "12-12": 2026
   },
   "08-29": [
     {
@@ -5169,6 +5170,52 @@
       "year": 2013,
       "image": "https://dn710206.ca.archive.org/0/items/mbid-112fd0e6-dd42-478b-80bb-dfaff8234367/mbid-112fd0e6-dd42-478b-80bb-dfaff8234367-37043558288_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/5883c535-6b1d-4bfe-95a1-55c6086f9818"
+    }
+  ],
+  "12-12": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "ABBA: The Album",
+      "curation": "오늘의 발견",
+      "artist": "아바",
+      "year": 1977,
+      "image": "https://dn721902.ca.archive.org/0/items/mbid-9fe7c486-57ea-450c-839a-c3a04d4d266b/mbid-9fe7c486-57ea-450c-839a-c3a04d4d266b-6682931074_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/819a08ac-170e-3c0e-8a1d-8e3138d56f77"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Restless",
+      "curation": "오늘의 발견",
+      "artist": "엑스지빗",
+      "year": 2000,
+      "image": "https://dn710907.ca.archive.org/0/items/mbid-9d80a9c8-a773-4aa1-95eb-d2acae8d3a20/mbid-9d80a9c8-a773-4aa1-95eb-d2acae8d3a20-24746559183_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/90123f6c-147e-32cb-8cb6-4e8b5d4e3f72"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "R&B/SOUL",
+      "title": "Tell Me It's Over",
+      "curation": "오늘의 발견",
+      "artist": "에이브릴 라빈",
+      "year": 2018,
+      "image": "https://dn710205.ca.archive.org/0/items/mbid-5d6f9572-7541-4200-b2e7-72a16a514e96/mbid-5d6f9572-7541-4200-b2e7-72a16a514e96-21650211558_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/438946e6-e87c-44bc-bbfa-fc201baf125e"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Sandinista!",
+      "curation": "오늘의 발견",
+      "artist": "더 클래시",
+      "year": 1980,
+      "image": "https://dn721704.ca.archive.org/0/items/mbid-f1f9698f-c86a-470d-86a7-a5ec0c9e3cb6/mbid-f1f9698f-c86a-470d-86a7-a5ec0c9e3cb6-5133157906_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/ff729e76-b7c5-3877-bf7d-bbad4fde43cb"
     }
   ]
 }
