@@ -191,7 +191,8 @@
     "12-09": 2026,
     "12-10": 2026,
     "12-11": 2026,
-    "12-12": 2026
+    "12-12": 2026,
+    "12-13": 2026
   },
   "08-29": [
     {
@@ -5216,6 +5217,63 @@
       "year": 1980,
       "image": "https://dn721704.ca.archive.org/0/items/mbid-f1f9698f-c86a-470d-86a7-a5ec0c9e3cb6/mbid-f1f9698f-c86a-470d-86a7-a5ec0c9e3cb6-5133157906_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/ff729e76-b7c5-3877-bf7d-bbad4fde43cb"
+    }
+  ],
+  "12-13": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Future Nostalgia",
+      "curation": "오늘의 발견",
+      "artist": "두아 리파",
+      "year": 2019,
+      "image": "https://dn721609.ca.archive.org/0/items/mbid-5aa95ce7-0240-4021-9008-8114d95183c1/mbid-5aa95ce7-0240-4021-9008-8114d95183c1-27175129454_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/37cfca48-dabb-48b9-8a76-0ea08a965eb9"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Missionary",
+      "curation": "오늘의 발견",
+      "artist": "스눕 독",
+      "year": 2024,
+      "image": "https://dn710105.ca.archive.org/0/items/mbid-3988251a-57e4-42bf-9b4f-12a8b914934d/mbid-3988251a-57e4-42bf-9b4f-12a8b914934d-40669323651_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/0f29804c-68a6-4670-b695-432931a4a4c5"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "R&B/SOUL",
+      "title": "Blue Lights in the Basement",
+      "curation": "오늘의 발견",
+      "artist": "로버타 플랙",
+      "year": 1977,
+      "image": "https://dn710606.ca.archive.org/0/items/mbid-f48ce0a4-d034-4725-bfbe-e1c5d9f743a8/mbid-f48ce0a4-d034-4725-bfbe-e1c5d9f743a8-14699914207_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/16a8edf3-6836-30cb-b648-a5ad0cef9b5c"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Guerolito",
+      "curation": "오늘의 발견",
+      "artist": "벡",
+      "year": 2005,
+      "image": "https://ia601403.us.archive.org/21/items/mbid-fceb4ef9-3c37-4bc2-9d74-308e79af22e6/mbid-fceb4ef9-3c37-4bc2-9d74-308e79af22e6-8198845748_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/741bbbea-63d1-3aca-9e53-d9846aa069d7"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "Sensational Feeling Nine",
+      "curation": "오늘의 발견",
+      "artist": "SF9",
+      "year": 2017,
+      "image": "https://dn720708.ca.archive.org/0/items/mbid-2f13d275-edeb-47e8-9737-7e41c3c08ad3/mbid-2f13d275-edeb-47e8-9737-7e41c3c08ad3-18869278243_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/dc74e09d-4bf2-4e25-9883-8603068ab422"
     }
   ]
 }
