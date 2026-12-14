@@ -192,7 +192,8 @@
     "12-10": 2026,
     "12-11": 2026,
     "12-12": 2026,
-    "12-13": 2026
+    "12-13": 2026,
+    "12-14": 2026
   },
   "08-29": [
     {
@@ -5274,6 +5275,52 @@
       "year": 2017,
       "image": "https://dn720708.ca.archive.org/0/items/mbid-2f13d275-edeb-47e8-9737-7e41c3c08ad3/mbid-2f13d275-edeb-47e8-9737-7e41c3c08ad3-18869278243_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/dc74e09d-4bf2-4e25-9883-8603068ab422"
+    }
+  ],
+  "12-14": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "Incesticide",
+      "curation": "오늘의 발견",
+      "artist": "너바나",
+      "year": 1992,
+      "image": "https://dn721909.ca.archive.org/0/items/mbid-df89fb27-14a6-4814-87a4-39b7d9698e4d/mbid-df89fb27-14a6-4814-87a4-39b7d9698e4d-38239449645_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/01cf1391-141b-3c87-8650-45ade6e59070"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "HIP-HOP",
+      "title": "Protect Ya Neck",
+      "curation": "오늘의 발견",
+      "artist": "우 탱 클랜",
+      "year": 1992,
+      "image": "https://ia601501.us.archive.org/24/items/mbid-3ce840e9-b2c7-49f1-b5d7-df35a7bae4a8/mbid-3ce840e9-b2c7-49f1-b5d7-df35a7bae4a8-14375751278_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/b3e96ab4-bd5f-34b5-b5d2-ca4cd1c78fc8"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "London Calling",
+      "curation": "오늘의 발견",
+      "artist": "더 클래시",
+      "year": 1979,
+      "image": "https://ia601505.us.archive.org/32/items/mbid-7bec22a0-eb73-4b79-a619-b253d5c2af87/mbid-7bec22a0-eb73-4b79-a619-b253d5c2af87-44824441588_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/8d73e45e-7ca1-3cb4-ae28-6da76196c17c"
+    },
+    {
+      "region": "KR",
+      "type": "싱글",
+      "genre": "KOREAN MUSIC",
+      "title": "Beautiful Christmas",
+      "curation": "오늘의 발견",
+      "artist": "레드벨벳",
+      "year": 2022,
+      "image": "https://dn721900.ca.archive.org/0/items/mbid-f7c95ca5-754d-4fa4-82e1-e65697bc2810/mbid-f7c95ca5-754d-4fa4-82e1-e65697bc2810-34350572010_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/d3fbb22b-33c3-4331-87d6-82e8fca34bd2"
     }
   ]
 }
