@@ -193,7 +193,8 @@
     "12-11": 2026,
     "12-12": 2026,
     "12-13": 2026,
-    "12-14": 2026
+    "12-14": 2026,
+    "12-15": 2026
   },
   "08-29": [
     {
@@ -5321,6 +5322,63 @@
       "year": 2022,
       "image": "https://dn721900.ca.archive.org/0/items/mbid-f7c95ca5-754d-4fa4-82e1-e65697bc2810/mbid-f7c95ca5-754d-4fa4-82e1-e65697bc2810-34350572010_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/d3fbb22b-33c3-4331-87d6-82e8fca34bd2"
+    }
+  ],
+  "12-15": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "The Chronic",
+      "curation": "오늘의 발견",
+      "artist": "닥터 드레",
+      "year": 1992,
+      "image": "https://dn711004.ca.archive.org/0/items/mbid-924a0c96-6967-4452-9d27-f04987b55b69/mbid-924a0c96-6967-4452-9d27-f04987b55b69-8671573092_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/ad444843-7160-33d7-b0c9-fc99f2c14a99"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Revival (에미넴의 음반)",
+      "curation": "오늘의 발견",
+      "artist": "에미넴",
+      "year": 2017,
+      "image": "https://dn710705.ca.archive.org/0/items/mbid-e3889a26-30ea-4e69-a232-3754192f68ae/mbid-e3889a26-30ea-4e69-a232-3754192f68ae-18589961964_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/cfc62e61-686c-46cd-a453-608979646f71"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "R&B/SOUL",
+      "title": "Q11198481",
+      "curation": "오늘의 발견",
+      "artist": "Folder",
+      "year": 1999,
+      "image": "https://ia600701.us.archive.org/30/items/mbid-1522e721-7d26-46a4-b5f9-a39980721471/mbid-1522e721-7d26-46a4-b5f9-a39980721471-11678592404_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/a38af3d9-33a4-4617-bfb0-deff5ec47c51"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "ROCK",
+      "title": "All Nightmare Long",
+      "curation": "오늘의 발견",
+      "artist": "메탈리카",
+      "year": 2008,
+      "image": "https://dn721908.ca.archive.org/0/items/mbid-21bb9eeb-44cd-493f-a509-2cb8e3ac40cc/mbid-21bb9eeb-44cd-493f-a509-2cb8e3ac40cc-35010897996_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/7c9c7f21-9443-3700-8fd1-f8bb2a73e76b"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "Dear",
+      "curation": "오늘의 발견",
+      "artist": "에이핑크",
+      "year": 2016,
+      "image": "https://dn710807.ca.archive.org/0/items/mbid-9d3520b1-c032-4427-9cfb-e09daa4c4c2e/mbid-9d3520b1-c032-4427-9cfb-e09daa4c4c2e-15421343444_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/270b117f-ff2c-40ff-ab2e-366264d5ad8b"
     }
   ]
 }
