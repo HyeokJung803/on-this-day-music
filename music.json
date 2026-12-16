@@ -194,7 +194,8 @@
     "12-12": 2026,
     "12-13": 2026,
     "12-14": 2026,
-    "12-15": 2026
+    "12-15": 2026,
+    "12-16": 2026
   },
   "08-29": [
     {
@@ -5379,6 +5380,52 @@
       "year": 2016,
       "image": "https://dn710807.ca.archive.org/0/items/mbid-9d3520b1-c032-4427-9cfb-e09daa4c4c2e/mbid-9d3520b1-c032-4427-9cfb-e09daa4c4c2e-15421343444_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/270b117f-ff2c-40ff-ab2e-366264d5ad8b"
+    }
+  ],
+  "12-16": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Christmas Tree",
+      "curation": "오늘의 발견",
+      "artist": "스페이스 카우보이",
+      "year": 2008,
+      "image": "https://dn721909.ca.archive.org/0/items/mbid-247b59d2-d300-41eb-a8bd-e68a094aca63/mbid-247b59d2-d300-41eb-a8bd-e68a094aca63-39349815595_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/77be311c-af2f-481c-aa66-0882eb8a3be1"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "ISouljaBoyTellem",
+      "curation": "오늘의 발견",
+      "artist": "솔자 보이",
+      "year": 2008,
+      "image": "https://dn721604.ca.archive.org/0/items/mbid-fde61d0d-a7d1-472f-9cbb-f2a8f24eb3e4/mbid-fde61d0d-a7d1-472f-9cbb-f2a8f24eb3e4-40070308169_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/0dcd82bb-7d92-344a-82ff-898f201dd8e1"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "When the World Comes Down",
+      "curation": "오늘의 발견",
+      "artist": "올 아메리칸 리젝트",
+      "year": 2008,
+      "image": "https://dn710200.ca.archive.org/0/items/mbid-c64fa601-1f58-428a-9786-44571eaf9421/mbid-c64fa601-1f58-428a-9786-44571eaf9421-28606981909_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/2ce57a09-9b74-3571-a72b-79ff59ff89af"
+    },
+    {
+      "region": "KR",
+      "type": "싱글",
+      "genre": "KOREAN MUSIC",
+      "title": "떴다 오빠",
+      "curation": "오늘의 발견",
+      "artist": "동해 & 은혁",
+      "year": 2011,
+      "image": "https://dn710203.ca.archive.org/0/items/mbid-1e7899c7-3047-4db9-bc81-b423154308c7/mbid-1e7899c7-3047-4db9-bc81-b423154308c7-33050898648_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/c07aa57c-afa2-45c5-97a5-bb76ead66714"
     }
   ]
 }
