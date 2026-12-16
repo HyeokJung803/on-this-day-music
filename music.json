@@ -195,7 +195,8 @@
     "12-13": 2026,
     "12-14": 2026,
     "12-15": 2026,
-    "12-16": 2026
+    "12-16": 2026,
+    "12-17": 2026
   },
   "08-29": [
     {
@@ -5426,6 +5427,52 @@
       "year": 2011,
       "image": "https://dn710203.ca.archive.org/0/items/mbid-1e7899c7-3047-4db9-bc81-b423154308c7/mbid-1e7899c7-3047-4db9-bc81-b423154308c7-33050898648_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/c07aa57c-afa2-45c5-97a5-bb76ead66714"
+    }
+  ],
+  "12-17": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Cheap Thrills",
+      "curation": "오늘의 발견",
+      "artist": "시아 풀러",
+      "year": 2015,
+      "image": "https://dn721903.ca.archive.org/0/items/mbid-df1eebd9-6bd6-417d-aee7-2621d6ac5f17/mbid-df1eebd9-6bd6-417d-aee7-2621d6ac5f17-40098926743_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/c7d77cf5-03ea-40cc-9714-20615edf0e8a"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "HIP-HOP",
+      "title": "Sweat",
+      "curation": "오늘의 발견",
+      "artist": "Snoop Dogg (What's My Name Pt. 2)",
+      "year": 2010,
+      "image": "https://dn721908.ca.archive.org/0/items/mbid-eb9a66d9-3cd3-4d9a-afaf-c59578fa392a/mbid-eb9a66d9-3cd3-4d9a-afaf-c59578fa392a-46183446441_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/4cd263b6-b1d9-4d13-be7a-3e78acb06ede"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Hunky Dory",
+      "curation": "오늘의 발견",
+      "artist": "데이비드 보위",
+      "year": 1971,
+      "image": "https://dn710602.ca.archive.org/0/items/mbid-98d6d2b9-d173-3313-a5d9-c740753c1a66/mbid-98d6d2b9-d173-3313-a5d9-c740753c1a66-1951275113_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/743b0b2e-a23a-3182-950e-232f8cb0dfb7"
+    },
+    {
+      "region": "KR",
+      "type": "싱글",
+      "genre": "KOREAN MUSIC",
+      "title": "RE : WIND",
+      "curation": "오늘의 발견",
+      "artist": "이세계아이돌",
+      "year": 2021,
+      "image": "https://dn721807.ca.archive.org/0/items/mbid-18e3273a-5783-4269-b920-7c0069753e32/mbid-18e3273a-5783-4269-b920-7c0069753e32-31435529159_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/79c1d662-7949-46d3-bfa3-5b22feb05103"
     }
   ]
 }
