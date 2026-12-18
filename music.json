@@ -196,7 +196,8 @@
     "12-14": 2026,
     "12-15": 2026,
     "12-16": 2026,
-    "12-17": 2026
+    "12-17": 2026,
+    "12-19": 2026
   },
   "08-29": [
     {
@@ -5473,6 +5474,52 @@
       "year": 2021,
       "image": "https://dn721807.ca.archive.org/0/items/mbid-18e3273a-5783-4269-b920-7c0069753e32/mbid-18e3273a-5783-4269-b920-7c0069753e32-31435529159_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/79c1d662-7949-46d3-bfa3-5b22feb05103"
+    }
+  ],
+  "12-19": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "The Meaning of Peace",
+      "curation": "오늘의 발견",
+      "artist": "고다 구미",
+      "year": 2001,
+      "image": "https://dn710303.ca.archive.org/0/items/mbid-e5e13756-238e-45ea-bb45-0c8594169f34/mbid-e5e13756-238e-45ea-bb45-0c8594169f34-8837591802_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/1ff4d805-ac53-3820-ac0a-dd68f8bdce5e"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Lights Out",
+      "curation": "오늘의 발견",
+      "artist": "릴 웨인",
+      "year": 2000,
+      "image": "https://dn710605.ca.archive.org/0/items/mbid-24e5a0c7-025b-44ac-a659-d037a2878cb9/mbid-24e5a0c7-025b-44ac-a659-d037a2878cb9-14579716601_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/75609bd7-cf30-3a00-a4f7-34698dfe5c04"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "R&B/SOUL",
+      "title": "Back in Love Again",
+      "curation": "오늘의 발견",
+      "artist": "MISIA",
+      "year": 2012,
+      "image": "https://dn721806.ca.archive.org/0/items/mbid-bb0ce182-1ac2-4325-93f6-ac9781c5948c/mbid-bb0ce182-1ac2-4325-93f6-ac9781c5948c-34752802531_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/f51061a6-bec5-45e6-88eb-61c7199f8bc1"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Razorblade Romance",
+      "curation": "오늘의 발견",
+      "artist": "HIM",
+      "year": 1999,
+      "image": "https://dn710301.ca.archive.org/0/items/mbid-b1600af1-e780-4a7c-bb89-03a642d912ec/mbid-b1600af1-e780-4a7c-bb89-03a642d912ec-21846775397_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/17cb76c8-851a-3c15-ac6c-273d5131dfc7"
     }
   ]
 }
