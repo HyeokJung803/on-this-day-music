@@ -197,7 +197,8 @@
     "12-15": 2026,
     "12-16": 2026,
     "12-17": 2026,
-    "12-19": 2026
+    "12-19": 2026,
+    "12-20": 2026
   },
   "08-29": [
     {
@@ -5520,6 +5521,19 @@
       "year": 1999,
       "image": "https://dn710301.ca.archive.org/0/items/mbid-b1600af1-e780-4a7c-bb89-03a642d912ec/mbid-b1600af1-e780-4a7c-bb89-03a642d912ec-21846775397_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/17cb76c8-851a-3c15-ac6c-273d5131dfc7"
+    }
+  ],
+  "12-20": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "Historias de un capricornio",
+      "curation": "오늘의 발견",
+      "artist": "대천사",
+      "year": 2019,
+      "image": "https://ia903200.us.archive.org/2/items/mbid-9b0b8a59-ddd0-4892-bdbd-aba6ad029559/mbid-9b0b8a59-ddd0-4892-bdbd-aba6ad029559-31665556726_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/6d928eac-f434-482b-af9c-ddb27d077262"
     }
   ]
 }
