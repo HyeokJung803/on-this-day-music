@@ -198,7 +198,8 @@
     "12-16": 2026,
     "12-17": 2026,
     "12-19": 2026,
-    "12-20": 2026
+    "12-20": 2026,
+    "12-21": 2026
   },
   "08-29": [
     {
@@ -5534,6 +5535,52 @@
       "year": 2019,
       "image": "https://ia903200.us.archive.org/2/items/mbid-9b0b8a59-ddd0-4892-bdbd-aba6ad029559/mbid-9b0b8a59-ddd0-4892-bdbd-aba6ad029559-31665556726_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/6d928eac-f434-482b-af9c-ddb27d077262"
+    }
+  ],
+  "12-21": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Fire on Fire",
+      "curation": "오늘의 발견",
+      "artist": "샘 스미스",
+      "year": 2018,
+      "image": "https://dn710607.ca.archive.org/0/items/mbid-02817893-4e9f-4abe-906d-45121d4795bd/mbid-02817893-4e9f-4abe-906d-45121d4795bd-21778474380_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/64bf341e-49d8-4a80-b7ee-54279b01f531"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "I Am Greater than I Was",
+      "curation": "오늘의 발견",
+      "artist": "21 새비지",
+      "year": 2018,
+      "image": "https://dn710003.ca.archive.org/0/items/mbid-1fedf6e5-ae2a-4d42-b274-3a3f6bff35ee/mbid-1fedf6e5-ae2a-4d42-b274-3a3f6bff35ee-21785729952_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/f56fbad2-66bc-4c51-b744-1349835e7a7c"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "All You Need Is Now",
+      "curation": "오늘의 발견",
+      "artist": "듀란 듀란",
+      "year": 2010,
+      "image": "https://dn710604.ca.archive.org/0/items/mbid-720d05ec-9937-4f42-a02f-e84ef5d751b8/mbid-720d05ec-9937-4f42-a02f-e84ef5d751b8-10346253373_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/278be704-5c7d-4e45-a7dc-99120bf61926"
+    },
+    {
+      "region": "KR",
+      "type": "싱글",
+      "genre": "KOREAN MUSIC",
+      "title": "Amusement Park",
+      "curation": "오늘의 발견",
+      "artist": "백현",
+      "year": 2020,
+      "image": "https://ia801801.us.archive.org/32/items/mbid-87e30fb0-e94f-4565-a374-215b46af6b8e/mbid-87e30fb0-e94f-4565-a374-215b46af6b8e-28910114496_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/d785c13e-c213-4f83-8b11-86c695c203e9"
     }
   ]
 }
