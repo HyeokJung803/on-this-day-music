@@ -201,7 +201,8 @@
     "12-20": 2026,
     "12-21": 2026,
     "12-22": 2026,
-    "12-23": 2026
+    "12-23": 2026,
+    "12-24": 2026
   },
   "08-29": [
     {
@@ -5642,6 +5643,63 @@
       "year": 2019,
       "image": "https://dn711208.ca.archive.org/0/items/mbid-031a0229-2b0e-4bec-a3f8-f6aaf12f9a9f/mbid-031a0229-2b0e-4bec-a3f8-f6aaf12f9a9f-46500189517_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/2b1d5578-60d7-4a6c-9cfb-fedf72924641"
+    }
+  ],
+  "12-24": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Stay with Me",
+      "curation": "오늘의 발견",
+      "artist": "고다 구미",
+      "year": 2008,
+      "image": "https://dn711208.ca.archive.org/0/items/mbid-64131baa-10c6-4c1c-9b25-0875d7f4b0a9/mbid-64131baa-10c6-4c1c-9b25-0875d7f4b0a9-9364924022_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/de88f182-1a04-3a57-b1e8-d2462bf5083b"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "HIP-HOP",
+      "title": "Wow",
+      "curation": "오늘의 발견",
+      "artist": "타이가",
+      "year": 2018,
+      "image": "https://dn710305.ca.archive.org/0/items/mbid-46f6674f-f802-474b-bb54-87056a64e768/mbid-46f6674f-f802-474b-bb54-87056a64e768-22068243289_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/01c3ca56-2392-45ca-b120-f80a40fbf413"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "R&B/SOUL",
+      "title": "Q12490678",
+      "curation": "오늘의 발견",
+      "artist": "로사 로슬라이나",
+      "year": 2004,
+      "image": "https://dn711100.ca.archive.org/0/items/mbid-4cce7613-59f6-4d73-8031-046b1185b08f/mbid-4cce7613-59f6-4d73-8031-046b1185b08f-8149545102_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/e435bd30-2d12-4f2d-8ee4-859375675e1e"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "ROCK",
+      "title": "The One to Sing the Blues",
+      "curation": "오늘의 발견",
+      "artist": "모터헤드",
+      "year": 1990,
+      "image": "https://dn711101.ca.archive.org/0/items/mbid-df669874-bb98-437d-a63f-13d07d5080f7/mbid-df669874-bb98-437d-a63f-13d07d5080f7-42604604830_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/e4de119b-eb26-317e-b9a9-7f28b590fab2"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "WAKE UP",
+      "curation": "오늘의 발견",
+      "artist": "방탄소년단",
+      "year": 2014,
+      "image": "https://dn710305.ca.archive.org/0/items/mbid-e3da4d3b-3ad2-401b-8a05-aa9a184d3cd7/mbid-e3da4d3b-3ad2-401b-8a05-aa9a184d3cd7-14574385918_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/75ec671d-bd15-4bfa-baeb-f6054d2202db"
     }
   ]
 }
