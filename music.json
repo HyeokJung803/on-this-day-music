@@ -202,7 +202,8 @@
     "12-21": 2026,
     "12-22": 2026,
     "12-23": 2026,
-    "12-24": 2026
+    "12-24": 2026,
+    "12-25": 2026
   },
   "08-29": [
     {
@@ -5700,6 +5701,52 @@
       "year": 2014,
       "image": "https://dn710305.ca.archive.org/0/items/mbid-e3da4d3b-3ad2-401b-8a05-aa9a184d3cd7/mbid-e3da4d3b-3ad2-401b-8a05-aa9a184d3cd7-14574385918_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/75ec671d-bd15-4bfa-baeb-f6054d2202db"
+    }
+  ],
+  "12-25": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Feel the love / Merry-go-round",
+      "curation": "오늘의 발견",
+      "artist": "하마사키 아유미",
+      "year": 2013,
+      "image": "https://dn721608.ca.archive.org/0/items/mbid-d765d5c0-b130-4a72-896c-a0124134f105/mbid-d765d5c0-b130-4a72-896c-a0124134f105-38751477096_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/ab4e574f-d6a3-4074-8c55-61cb4c52abf5"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Whole Lotta Red",
+      "curation": "오늘의 발견",
+      "artist": "플레이보이 카티",
+      "year": 2020,
+      "image": "https://dn721809.ca.archive.org/0/items/mbid-43eb6482-3e42-4421-a134-6bdd3bb847a6/mbid-43eb6482-3e42-4421-a134-6bdd3bb847a6-28134926956_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/2c5de955-68c8-426b-bcc4-31f71d192e18"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "R&B/SOUL",
+      "title": "Good Days",
+      "curation": "오늘의 발견",
+      "artist": "Q16210722",
+      "year": 2020,
+      "image": "https://dn710001.ca.archive.org/0/items/mbid-b50d4e5c-b738-49e4-a93b-6bc266512369/mbid-b50d4e5c-b738-49e4-a93b-6bc266512369-28147542852_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/a815eeeb-3b59-4dbd-bc34-5a9381c547b8"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Vuoden synkin juhla",
+      "curation": "오늘의 발견",
+      "artist": "Viikate",
+      "year": 2001,
+      "image": "https://ia600405.us.archive.org/30/items/mbid-cc84f751-9bce-4e0d-af40-23e270764637/mbid-cc84f751-9bce-4e0d-af40-23e270764637-39881646301_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/2b20333e-5d58-3155-9013-79cfce665cd1"
     }
   ]
 }
