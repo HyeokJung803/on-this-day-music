@@ -203,7 +203,8 @@
     "12-22": 2026,
     "12-23": 2026,
     "12-24": 2026,
-    "12-25": 2026
+    "12-25": 2026,
+    "12-26": 2026
   },
   "08-29": [
     {
@@ -5747,6 +5748,41 @@
       "year": 2001,
       "image": "https://ia600405.us.archive.org/30/items/mbid-cc84f751-9bce-4e0d-af40-23e270764637/mbid-cc84f751-9bce-4e0d-af40-23e270764637-39881646301_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/2b20333e-5d58-3155-9013-79cfce665cd1"
+    }
+  ],
+  "12-26": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "Ugly Beauty",
+      "curation": "오늘의 발견",
+      "artist": "채의림",
+      "year": 2018,
+      "image": "https://dn710100.ca.archive.org/0/items/mbid-eb475e13-e095-484e-a9af-ed1016e553a5/mbid-eb475e13-e095-484e-a9af-ed1016e553a5-40639084612_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/bcc79547-77b5-4237-909f-1e330637fe91"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Q12089132",
+      "curation": "오늘의 발견",
+      "artist": "오케안 엘지",
+      "year": 2007,
+      "image": "https://dn710100.ca.archive.org/0/items/mbid-fe815959-d772-40c4-917f-d0086e335a49/mbid-fe815959-d772-40c4-917f-d0086e335a49-43360519158_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/54872447-53ee-4dab-9069-a84638be1710"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "New Chapter ＃2 : The Truth of Love",
+      "curation": "오늘의 발견",
+      "artist": "동방신기",
+      "year": 2018,
+      "image": "https://dn720303.ca.archive.org/0/items/mbid-82dc624a-08d4-4782-a2cd-f82d8b00f808/mbid-82dc624a-08d4-4782-a2cd-f82d8b00f808-44102408292_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/a4c90599-93a3-417c-85ca-1b4511477c17"
     }
   ]
 }
