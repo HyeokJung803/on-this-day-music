@@ -204,7 +204,8 @@
     "12-23": 2026,
     "12-24": 2026,
     "12-25": 2026,
-    "12-26": 2026
+    "12-26": 2026,
+    "12-27": 2026
   },
   "08-29": [
     {
@@ -5783,6 +5784,52 @@
       "year": 2018,
       "image": "https://dn720303.ca.archive.org/0/items/mbid-82dc624a-08d4-4782-a2cd-f82d8b00f808/mbid-82dc624a-08d4-4782-a2cd-f82d8b00f808-44102408292_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/a4c90599-93a3-417c-85ca-1b4511477c17"
+    }
+  ],
+  "12-27": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Back to Friends",
+      "curation": "오늘의 발견",
+      "artist": "Q133444448",
+      "year": 2024,
+      "image": "https://dn721705.ca.archive.org/0/items/mbid-43367358-fed9-4518-86be-c157676fea91/mbid-43367358-fed9-4518-86be-c157676fea91-41215287317_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/fc89624d-1a45-452e-aa83-3786c747cfbe"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "JackBoys",
+      "curation": "오늘의 발견",
+      "artist": "Jackboys",
+      "year": 2019,
+      "image": "https://dn721601.ca.archive.org/0/items/mbid-98ea43f4-4617-4a41-b8fa-f14bc78bfe11/mbid-98ea43f4-4617-4a41-b8fa-f14bc78bfe11-28619214327_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/90c51cee-0079-4d87-9fac-5c2683a438ac"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "John Wesley Harding",
+      "curation": "오늘의 발견",
+      "artist": "밥 딜런",
+      "year": 1967,
+      "image": "https://dn710704.ca.archive.org/0/items/mbid-8e7e12b2-46ff-4e6b-8384-2ce538d90dcc/mbid-8e7e12b2-46ff-4e6b-8384-2ce538d90dcc-11093140664_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/32981714-597a-32dd-9f29-b2f7566fed89"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "너의 결혼식",
+      "curation": "오늘의 발견",
+      "artist": "신화",
+      "year": 2002,
+      "image": "https://dn710607.ca.archive.org/0/items/mbid-f029f644-a0fd-4c58-b30d-4ecc422fa226/mbid-f029f644-a0fd-4c58-b30d-4ecc422fa226-8454644713_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/381be2ed-bb11-3c70-b928-6884a27ca2ca"
     }
   ]
 }
