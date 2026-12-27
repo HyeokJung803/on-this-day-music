@@ -205,7 +205,8 @@
     "12-24": 2026,
     "12-25": 2026,
     "12-26": 2026,
-    "12-27": 2026
+    "12-27": 2026,
+    "12-28": 2026
   },
   "08-29": [
     {
@@ -5830,6 +5831,30 @@
       "year": 2002,
       "image": "https://dn710607.ca.archive.org/0/items/mbid-f029f644-a0fd-4c58-b30d-4ecc422fa226/mbid-f029f644-a0fd-4c58-b30d-4ecc422fa226-8454644713_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/381be2ed-bb11-3c70-b928-6884a27ca2ca"
+    }
+  ],
+  "12-28": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Please Miniskirt Postwoman!",
+      "curation": "오늘의 발견",
+      "artist": "안주루무",
+      "year": 2011,
+      "image": "https://ia600109.us.archive.org/5/items/mbid-822985f8-7782-4678-a278-67838a30d134/mbid-822985f8-7782-4678-a278-67838a30d134-1758610116_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/e3e22ded-62de-4265-a45b-f89fb021e2c9"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Pure Jerry: Keystone Berkeley, September 1, 1974",
+      "curation": "오늘의 발견",
+      "artist": "제리 가르시아",
+      "year": 2004,
+      "image": "https://dn721805.ca.archive.org/0/items/mbid-84d63bd9-c8fc-4618-8e16-620d444b38fb/mbid-84d63bd9-c8fc-4618-8e16-620d444b38fb-32925967042_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/58ce23d8-9e57-461f-acce-ba3e76b6141a"
     }
   ]
 }
