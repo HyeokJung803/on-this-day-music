@@ -207,7 +207,8 @@
     "12-26": 2026,
     "12-27": 2026,
     "12-28": 2026,
-    "12-29": 2026
+    "12-29": 2026,
+    "12-30": 2026
   },
   "08-29": [
     {
@@ -5902,6 +5903,52 @@
       "year": 1997,
       "image": "https://dn710101.ca.archive.org/0/items/mbid-0ed20345-dc06-405d-8c2f-b81d05f6f4c4/mbid-0ed20345-dc06-405d-8c2f-b81d05f6f4c4-46045840653_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/b49198cd-1d83-3bf1-827e-d5f79f73dd24"
+    }
+  ],
+  "12-30": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Melon Tea",
+      "curation": "오늘의 발견",
+      "artist": "고잉 언더 그라운드",
+      "year": 2009,
+      "image": "https://ia800504.us.archive.org/32/items/mbid-49916adc-2d00-429f-9ae8-ce2f38c1b3df/mbid-49916adc-2d00-429f-9ae8-ce2f38c1b3df-7097864701_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/f4d9d45b-8d1a-47bf-a25e-d2c2d471db0f"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Música para adultos",
+      "curation": "오늘의 발견",
+      "artist": "Luigi 21 Plus",
+      "year": 2009,
+      "image": "https://ia902803.us.archive.org/15/items/mbid-8c7ad3be-1d5b-4406-8793-34a7f4b571c7/mbid-8c7ad3be-1d5b-4406-8793-34a7f4b571c7-17332251381_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/f150b2ef-d35c-48cb-9ba6-2d2fb7f511d9"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "ROCK",
+      "title": "I Can't Dance",
+      "curation": "오늘의 발견",
+      "artist": "제네시스",
+      "year": 1991,
+      "image": "https://ia800807.us.archive.org/30/items/mbid-c7d40344-bdbc-4e01-bfb1-09caa8aebce6/mbid-c7d40344-bdbc-4e01-bfb1-09caa8aebce6-12665492626_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/f62b98ce-a022-3d7f-853c-710f87b6fcf6"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "DEUXISM",
+      "curation": "오늘의 발견",
+      "artist": "듀스",
+      "year": 1993,
+      "image": "https://dn721902.ca.archive.org/0/items/mbid-89aa01f6-dd02-4042-8267-636765d25e11/mbid-89aa01f6-dd02-4042-8267-636765d25e11-28492331725_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/68a9efae-3cd5-3907-a712-8546020d5689"
     }
   ]
 }
