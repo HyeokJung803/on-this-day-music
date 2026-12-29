@@ -206,7 +206,8 @@
     "12-25": 2026,
     "12-26": 2026,
     "12-27": 2026,
-    "12-28": 2026
+    "12-28": 2026,
+    "12-29": 2026
   },
   "08-29": [
     {
@@ -5855,6 +5856,52 @@
       "year": 2004,
       "image": "https://dn721805.ca.archive.org/0/items/mbid-84d63bd9-c8fc-4618-8e16-620d444b38fb/mbid-84d63bd9-c8fc-4618-8e16-620d444b38fb-32925967042_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/58ce23d8-9e57-461f-acce-ba3e76b6141a"
+    }
+  ],
+  "12-29": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "I Should Be So Lucky",
+      "curation": "오늘의 발견",
+      "artist": "카일리 미노그",
+      "year": 1987,
+      "image": "https://dn721803.ca.archive.org/0/items/mbid-faa45ffe-b0bd-44ef-8689-888321a7bf1c/mbid-faa45ffe-b0bd-44ef-8689-888321a7bf1c-38817484836_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/713759db-2580-3e8d-8344-5cbe6b943ef6"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "HIP-HOP",
+      "title": "Twenty One Pilots (음반)",
+      "curation": "오늘의 발견",
+      "artist": "트웬티 원 파일럿츠",
+      "year": 2009,
+      "image": "https://ia803209.us.archive.org/16/items/mbid-f962ee2d-41cd-4a47-8f8c-dc402eacfaf3/mbid-f962ee2d-41cd-4a47-8f8c-dc402eacfaf3-10077631133_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/480b2f67-7ad6-4e5e-a308-d243cb61f664"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "R&B/SOUL",
+      "title": "This Love",
+      "curation": "오늘의 발견",
+      "artist": "방대동",
+      "year": 2006,
+      "image": "https://dn710300.ca.archive.org/0/items/mbid-4d75d211-4c47-4ea0-a8c1-6c537ae79e1e/mbid-4d75d211-4c47-4ea0-a8c1-6c537ae79e1e-45465641000_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/c78cf5af-3a6a-3ab1-a06b-5457059b91a7"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "ROCK",
+      "title": "Satan Rejected My Soul",
+      "curation": "오늘의 발견",
+      "artist": "모리세이",
+      "year": 1997,
+      "image": "https://dn710101.ca.archive.org/0/items/mbid-0ed20345-dc06-405d-8c2f-b81d05f6f4c4/mbid-0ed20345-dc06-405d-8c2f-b81d05f6f4c4-46045840653_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/b49198cd-1d83-3bf1-827e-d5f79f73dd24"
     }
   ]
 }
