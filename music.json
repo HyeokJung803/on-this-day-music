@@ -208,7 +208,8 @@
     "12-27": 2026,
     "12-28": 2026,
     "12-29": 2026,
-    "12-30": 2026
+    "12-30": 2026,
+    "12-31": 2026
   },
   "08-29": [
     {
@@ -5949,6 +5950,41 @@
       "year": 1993,
       "image": "https://dn721902.ca.archive.org/0/items/mbid-89aa01f6-dd02-4042-8267-636765d25e11/mbid-89aa01f6-dd02-4042-8267-636765d25e11-28492331725_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/68a9efae-3cd5-3907-a712-8546020d5689"
+    }
+  ],
+  "12-31": [
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "POP",
+      "title": "Only One",
+      "curation": "오늘의 발견",
+      "artist": "폴 매카트니",
+      "year": 2014,
+      "image": "https://ia803109.us.archive.org/18/items/mbid-95ede655-ad25-4a32-a367-3a32edb0ad55/mbid-95ede655-ad25-4a32-a367-3a32edb0ad55-39059483909_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/5831c526-ed4a-4b41-b70e-d3f39965ddc3"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "싱글",
+      "genre": "HIP-HOP",
+      "title": "Q137645693",
+      "curation": "오늘의 발견",
+      "artist": "Geolier",
+      "year": 2025,
+      "image": "https://dn711005.ca.archive.org/0/items/mbid-d63dd0a3-5344-41cd-a009-d907377f773f/mbid-d63dd0a3-5344-41cd-a009-d907377f773f-46353179117_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/793748e6-fb32-487f-9a87-a516220f7863"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "The Mighty Microscope",
+      "curation": "오늘의 발견",
+      "artist": "버킷헤드",
+      "year": 2014,
+      "image": "https://dn710603.ca.archive.org/0/items/mbid-2ee906ed-930a-4a46-b7db-9e6ca91923b4/mbid-2ee906ed-930a-4a46-b7db-9e6ca91923b4-9410670076_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/abdd37d4-1302-4a2c-beea-3381e54c6c4f"
     }
   ]
 }
