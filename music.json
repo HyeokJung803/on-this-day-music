@@ -209,7 +209,8 @@
     "12-28": 2026,
     "12-29": 2026,
     "12-30": 2026,
-    "12-31": 2026
+    "12-31": 2026,
+    "01-02": 2027
   },
   "08-29": [
     {
@@ -5985,6 +5986,41 @@
       "year": 2014,
       "image": "https://dn710603.ca.archive.org/0/items/mbid-2ee906ed-930a-4a46-b7db-9e6ca91923b4/mbid-2ee906ed-930a-4a46-b7db-9e6ca91923b4-9410670076_thumb500.jpg",
       "url": "https://musicbrainz.org/release-group/abdd37d4-1302-4a2c-beea-3381e54c6c4f"
+    }
+  ],
+  "01-02": [
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "POP",
+      "title": "Bonnie and Clyde",
+      "curation": "오늘의 발견",
+      "artist": "세르주 갱스부르",
+      "year": 1968,
+      "image": "https://dn711104.ca.archive.org/0/items/mbid-4dabe54e-5e7c-4aef-b9e9-e000e0d1bd6b/mbid-4dabe54e-5e7c-4aef-b9e9-e000e0d1bd6b-25778719126_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/2a71f625-8d30-330a-b50d-3dd81fa1a33b"
+    },
+    {
+      "region": "GLOBAL",
+      "type": "앨범",
+      "genre": "ROCK",
+      "title": "Elvis: A Legendary Performer Volume 1",
+      "curation": "오늘의 발견",
+      "artist": "엘비스 프레슬리",
+      "year": 1974,
+      "image": "https://dn721207.ca.archive.org/0/items/mbid-436df200-b7a7-4c63-b6f1-81cf836e8ef7/mbid-436df200-b7a7-4c63-b6f1-81cf836e8ef7-42040099012_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/d9f9fda1-be7f-3dff-b661-948096359f3f"
+    },
+    {
+      "region": "KR",
+      "type": "앨범",
+      "genre": "KOREAN MUSIC",
+      "title": "십년이 지나도…",
+      "curation": "오늘의 발견",
+      "artist": "박진영",
+      "year": 1998,
+      "image": "https://dn710201.ca.archive.org/0/items/mbid-145ca617-ff68-4701-b56b-a59491588110/mbid-145ca617-ff68-4701-b56b-a59491588110-28537292501_thumb500.jpg",
+      "url": "https://musicbrainz.org/release-group/d00e70ad-f950-47c6-a363-47748b7aa1a4"
     }
   ]
 }
